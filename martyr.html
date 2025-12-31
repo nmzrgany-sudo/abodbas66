@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شهید حاج حمید تقوی‌فر - ابودبس</title>
+    <meta name="description" content="زندگی‌نامه کامل شهید حاج حمید تقوی‌فر، سردار سامراء و ابومریم عراق از روستای ابودبس. شهید والامقام دوران دفاع مقدس.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-green: #4CAF50;
+            --light-green: #8BC34A;
+            --blue: #2196F3;
+            --brown: #795548;
+            --light-brown: #A1887F;
+            --dark-bg: #1a1a1a;
+            --light-bg: #f8f8f8;
+            --text-dark: #333;
+            --text-light: #f8f8f8;
+            --green-btn: #4CAF50;
+            --martyr-red: #c41e3a;
+            --martyr-gold: #d4af37;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+            direction: rtl;
+            text-align: right;
+            line-height: 1.8;
+        }
+        
+        body.dark-mode {
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+        }
+        
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(76, 175, 80, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+        
+        body.dark-mode .navbar {
+            background: rgba(76, 175, 80, 0.95);
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .nav-menu a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--light-green);
+            transform: translateY(-2px);
+        }
+        
+        .nav-menu a.active {
+            color: var(--light-green);
+            font-weight: 700;
+        }
+        
+        .nav-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+        
+        .theme-toggle {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 50%;
+            transition: background 0.3s ease;
+            color: white;
+        }
+        
+        .theme-toggle:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        .contact-btn {
+            background: var(--green-btn);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .contact-btn:hover {
+            background: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+        }
+        
+        /* Hero Section */
+        .martyr-hero {
+            background: linear-gradient(135deg, var(--martyr-red) 0%, var(--martyr-gold) 100%);
+            color: white;
+            padding: 150px 0 100px;
+            text-align: center;
+            margin-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .martyr-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('hero-shahid-taghavi.png') center/cover;
+            opacity: 0.2;
+            z-index: 0;
+        }
+        
+        .martyr-hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .martyr-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .martyr-title {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+        
+        .martyr-quote {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto;
+            font-style: italic;
+            opacity: 0.9;
+            line-height: 2;
+        }
+        
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        
+        .section {
+            margin-bottom: 4rem;
+        }
+        
+        .section h2 {
+            font-size: 2.5rem;
+            color: var(--martyr-red);
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 1rem;
+            text-align: center;
+        }
+        
+        .section h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--martyr-red), var(--martyr-gold));
+            border-radius: 2px;
+        }
+        
+        .section h3 {
+            font-size: 1.8rem;
+            color: var(--brown);
+            margin: 2rem 0 1rem;
+        }
+        
+        .section p {
+            font-size: 1.1rem;
+            line-height: 2;
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+        
+        /* Biography Grid */
+        .bio-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: start;
+            margin: 3rem 0;
+        }
+        
+        .bio-image {
+            text-align: center;
+        }
+        
+        .bio-image img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            border: 5px solid var(--martyr-gold);
+        }
+        
+        .bio-content {
+            padding: 2rem 0;
+        }
+        
+        .bio-info {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+            border-right: 4px solid var(--martyr-red);
+        }
+        
+        body.dark-mode .bio-info {
+            background: #2a2a2a;
+        }
+        
+        .bio-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .bio-item:last-child {
+            border-bottom: none;
+        }
+        
+        .bio-label {
+            font-weight: 700;
+            color: var(--brown);
+        }
+        
+        .bio-value {
+            color: var(--text-dark);
+        }
+        
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            right: 2rem;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(180deg, var(--martyr-red), var(--martyr-gold));
+            border-radius: 2px;
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            padding-right: 5rem;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            right: 1.25rem;
+            top: 1rem;
+            width: 1.5rem;
+            height: 1.5rem;
+            background: var(--martyr-red);
+            border-radius: 50%;
+            border: 4px solid white;
+            box-shadow: 0 0 0 4px var(--martyr-red);
+        }
+        
+        .timeline-year {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--martyr-gold);
+            margin-bottom: 0.5rem;
+        }
+        
+        .timeline-content {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-right: 4px solid var(--martyr-red);
+        }
+        
+        body.dark-mode .timeline-content {
+            background: #2a2a2a;
+        }
+        
+        /* Honors Section */
+        .honors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .honor-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            border-top: 4px solid var(--martyr-red);
+        }
+        
+        .honor-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        body.dark-mode .honor-card {
+            background: #2a2a2a;
+        }
+        
+        .honor-icon {
+            font-size: 3rem;
+            color: var(--martyr-gold);
+            margin-bottom: 1rem;
+        }
+        
+        .honor-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--martyr-red);
+            margin-bottom: 1rem;
+        }
+        
+        /* Quote Section */
+        .quote-section {
+            background: linear-gradient(135deg, var(--martyr-red), var(--martyr-gold));
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin: 3rem 0;
+            border-radius: 20px;
+        }
+        
+        .quote-text {
+            font-size: 1.5rem;
+            line-height: 2;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            font-style: italic;
+        }
+        
+        .quote-author {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+        
+        /* Memory Section */
+        .memory-section {
+            background: var(--light-bg);
+            padding: 4rem 2rem;
+            margin: 3rem 0;
+        }
+        
+        body.dark-mode .memory-section {
+            background: #2a2a2a;
+        }
+        
+        .memory-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .memory-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-right: 4px solid var(--martyr-gold);
+        }
+        
+        body.dark-mode .memory-card {
+            background: #2a2a2a;
+        }
+        
+        .memory-text {
+            font-style: italic;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            color: #555;
+        }
+        
+        body.dark-mode .memory-text {
+            color: #ccc;
+        }
+        
+        .memory-author {
+            font-weight: 700;
+            color: var(--brown);
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--brown);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+        
+        .footer p {
+            margin: 0;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            
+            .martyr-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .martyr-title {
+                font-size: 1.3rem;
+            }
+            
+            .bio-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .timeline::before {
+                right: 1rem;
+            }
+            
+            .timeline-item {
+                padding-right: 3rem;
+            }
+            
+            .timeline-item::before {
+                right: 0.25rem;
+            }
+            
+            .quote-text {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-tree"></i> ابودبس
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">خانه</a></li>
+                <li><a href="history.html">تاریخچه</a></li>
+                <li><a href="gallery.html">گالری</a></li>
+                <li><a href="products.html">محصولات</a></li>
+                <li><a href="martyr.html" class="active">شهید تقوی‌فر</a></li>
+                <li><a href="contact.html">تماس با ما</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="contact.html" class="contact-btn">
+                    <i class="fas fa-phone"></i>
+                    تماس
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="unnamed (4).ipg">
+        <div class="martyr-hero-content">
+            <h1>شهید حاج حمید تقوی‌فر</h1>
+            <div class="martyr-title">سردار سامراء و ابومریم عراق</div>
+            <div class="martyr-quote">
+                «ما برای دفاع از اسلام و میهن عزیزمان به جبهه آمده‌ایم و تا آخرین قطره خون در این راه خواهیم ماند. پیروزی از آنِ ماست.»
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Biography Section -->
+        <section class="section">
+            <h2>زندگی‌نامه</h2>
+            
+            <div class="bio-grid">
+                <div class="bio-image">
+                    <img src="unnamed (4).jpg" alt="سردار شهید حاج حمید تقوی‌فر">
+                </div>
+                
+                <div class="bio-content">
+                    <div class="bio-info">
+                        <div class="bio-item">
+                            <span class="bio-label">نام و نام خانوادگی:</span>
+                            <span class="bio-value">سردار حاج حمید تقوی‌فر</span>
+                        </div>
+                        <div class="bio-item">
+                            <span class="bio-label">نام پدر:</span>
+                            <span class="bio-value">شهید نصرالله</span>
+                        </div>
+                        <div class="bio-item">
+                            <span class="bio-label">تاریخ تولد:</span>
+                            <span class="bio-value">1338/6/20</span>
+                        </div>
+                        <div class="bio-item">
+                            <span class="bio-label">تاریخ شهادت:</span>
+                            <span class="bio-value">1393/10/6</span>
+                        </div>
+                        <div class="bio-item">
+                            <span class="bio-label">محل شهادت:</span>
+                            <span class="bio-value">شلمچه، عملیات کربلای ۵</span>
+                        </div>
+                        <div class="bio-item">
+                            <span class="bio-label">لقب:</span>
+                            <span class="bio-value">سردار سامراء، ابومریم عراق</span>
+                        </div>
+                        <div class="bio-item">
+                            <span class="bio-label">محل دفن:</span>
+                            <span class="bio-value"> پهشت زهرای (ص)اهواز قطعیه 29 ردیف22 شماره11 </span>
+                        </div>
+                    </div>
+                    
+                    <p>
+                        شهید حاج حمید تقوی‌فر در سال 1338 در روستای ابودبس از توابع شهرستان کارون در استان خوزستان چشم به جهان گشود. او در خانواده‌ای مذهبی و متدین پرورش یافت و از کودکی با آموزه‌های اسلامی و انقلابی آشنا شد.
+                    </p>
+                    <p>
+                        حمید در دوران نوجوانی و جوانی، همواره در مسجد روستا حضور فعال داشت و در فعالیت‌های مذهبی و انقلابی شرکت می‌کرد. او با شروع جنگ ایران و عراق، داوطلبانه به جبهه‌های حق علیه باطل شتافت و در عملیات‌های مختلفی شرکت کرد.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Military Service Timeline -->
+        <section class="section">
+            <h2>خدمت نظامی و عملیات‌ها</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">۱۳۶۰ - ۱۳۶۱</div>
+                    <div class="timeline-content">
+                        <h3>شروع خدمت در سپاه</h3>
+                        <p>
+                            حمید تقوی‌فر در سال ۱۳۶۰ به عضویت سپاه پاسداران انقلاب اسلامی درآمد و آموزش‌های نظامی را در اهواز گذراند. او با شجاعت و فداکاری در عملیات‌های مختلف شرکت کرد.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">۱۳۶۲</div>
+                    <div class="timeline-content">
+                        <h3>عملیات والفجر مقدماتی</h3>
+                        <p>
+                            شرکت فعال در عملیات والفجر مقدماتی در منطقه فکه و شکست حصر آبادان. در این عملیات، حمید با شجاعت خاصی جنگید و مورد تقدیر قرار گرفت.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">۱۳۶۳ - ۱۳۶۴</div>
+                    <div class="timeline-content">
+                        <h3>عملیات‌های بدر و خیبر</h3>
+                        <p>
+                            شرکت در عملیات‌های بدر و خیبر در منطقه شرق دجله و هورالعظیم. حمید در این عملیات‌ها نقش مهمی در هدایت نیروها و انجام مأموریت‌های خطرناک داشت.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">۱۳۶۵</div>
+                    <div class="timeline-content">
+                        <h3>عملیات کربلای ۵</h3>
+                        <p>
+                            شرکت در عملیات کربلای ۵ در منطقه شلمچه. این عملیات یکی از بزرگ‌ترین و مهم‌ترین عملیات‌های دوران دفاع مقدس بود که حمید در آن حضور فعال داشت.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">۱۳۶۶/۰۹/۲۷</div>
+                    <div class="timeline-content">
+                        <h3>شهادت</h3>
+                        <p>
+                            در تاریخ ۲۷ آذر ۱۳۶۶، حمید تقوی‌فر در منطقه شلمچه بر اثر اصابت ترکش خمپاره به شهادت رسید. او در حال کمک به مجروحان عملیات بود که مورد اصابت قرار گرفت.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Honors and Titles -->
+        <section class="section">
+            <h2>افتخارات و لقب‌ها</h2>
+            
+            <div class="honors-grid">
+                <div class="honor-card">
+                    <div class="honor-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3 class="honor-title">سردار سامراء</h3>
+                    <p>
+                        این لقب را به دلیل شجاعت و رشادت در عملیات آزادسازی سامراء از دست نیروهای بعثی به او دادند.
+                    </p>
+                </div>
+                
+                <div class="honor-card">
+                    <div class="honor-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="honor-title">ابومریم عراق</h3>
+                    <p>
+                        این لقب را به دلیل فداکاری و ایثار در کمک به مردم مظلوم عراق و محافظت از آنها دریافت کرد.
+                    </p>
+                </div>
+                
+                <div class="honor-card">
+                    <div class="honor-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="honor-title">پاسدار فداکار</h3>
+                    <p>
+                        به دلیل فداکاری‌های بی‌نظیر و ایثار در راه دفاع از اسلام و میهن، این عنوان را به او اعطا کردند.
+                    </p>
+                </div>
+                
+                <div class="honor-card">
+                    <div class="honor-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="honor-title">فرمانده برجسته</h3>
+                    <p>
+                        به دلیل شایستگی در فرماندهی و هدایت نیروها در عملیات‌های مختلف، این عنوان را کسب کرد.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Section -->
+        <section class="quote-section">
+            <div class="quote-text">
+                «شهادت هنر مردان خداست. ما برای دفاع از دین، ناموس و میهن خود به جبهه آمده‌ایم و اگر در این راه شهید شویم، افتخار بزرگی است که نصیبمان شده است."
+            </div>
+            <div class="quote-author">— شهید حاج حمید تقوی‌فر</div>
+        </section>
+
+        <!-- Memory Section -->
+        <section class="memory-section">
+            <div class="container">
+                <h2 class="section-title">خاطرات و یادگاری‌ها</h2>
+                
+                <div class="memory-grid">
+                    <div class="memory-card">
+                        <p class="memory-text">
+                            «حمید همیشه اولین نفری بود که برای نماز جماعت به مسجد می‌آمد. او عشق و علاقه خاصی به نماز اول وقت داشت و همیشه می‌گفت: "نماز ستون دین است.""
+                        </p>
+                        <div class="memory-author">— یکی از همرزمان</div>
+                    </div>
+                    
+                    <div class="memory-card">
+                        <p class="memory-text">
+                            «در یکی از عملیات‌ها، حمید به مجروحان کمک می‌کرد و حتی با وجود زخمی شدن خودش، دست از کمک به دیگران برنداشت. او واقعاً اسوه ایثار و فداکاری بود."
+                        </p>
+                        <div class="memory-author">— فرمانده گردان</div>
+                    </div>
+                    
+                    <div class="memory-card">
+                        <p class="memory-text">
+                            «وقتی خبر شهادت حمید را شنیدم، باور نکردنی بود. او همیشه می‌گفت: "اگر شهید شدم، گریه نکنید. من به آرزویم رسیده‌ام.""
+                        </p>
+                        <div class="memory-author">— خانواده شهید</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Legacy Section -->
+        <section class="section">
+            <h2>میراث و یادگار</h2>
+            
+            <p>
+                شهید حاج حمید تقوی‌فر نه تنها در روستای ابودبس، بلکه در کل منطقه کارون و استان خوزستان به عنوان یکی از شهدای برجسته و الگو شناخته می‌شود. نام و یاد او در مسجد روستا، مدرسه و خیابان‌های ابودبس زنده نگه داشته شده است.
+            </p>
+            
+            <p>
+                هر سال در سالگرد شهادت او، مراسم بزرگداشتی در روستای ابودبس برگزار می‌شود که مردم منطقه در آن شرکت می‌کنند و یاد و خاطره این شهید بزرگوار را گرامی می‌دارند.
+            </p>
+            
+            <p>
+                شهید تقوی‌فر نمونه کامل یک جوان مؤمن، انقلابی و فداکار بود که با ایثار خود، راه را برای نسل‌های بعدی هموار کرد. او با شهادت خود، پیام آورد که دفاع از میهن و دین، بالاترین افتخار است.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; ۱۴۰۴ ابودبس.IR - تمامی حقوق محفوظ است.</p>
+    </footer>
+
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle('dark-mode');
+            const themeIcon = document.querySelector('.theme-toggle i');
+            if (document.body.classList.contains('dark-mode')) {
+                themeIcon.className = 'fas fa-sun';
+            } else {
+                themeIcon.className = 'fas fa-moon';
+            }
+        }
+    </script>
+</body>
+</html>

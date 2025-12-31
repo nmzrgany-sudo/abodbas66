@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محصولات روستای ابودبس - abodbas.ir</title>
+    <meta name="description" content="محصولات مرغوب روستای ابودبس: خرمای برحی، شیره خرما، خرمای کلوته. تولیدکننده برتر خرمای استان خوزستان با ۳۰ هزار نخل.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-green: #4CAF50;
+            --light-green: #00ff4c;
+            --blue: #2196F3;
+            --brown: #82ecff;
+            --light-brown: #9fecff;
+            --dark-bg: #1a1a1a;
+            --light-bg: #f8f8f8;
+            --text-dark: rgb(255, 255, 255);
+            --text-light: #f8f8f8;
+            --green-btn: #4CAF50;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+            direction: rtl;
+            text-align: right;
+            line-height: 1.8;
+        }
+        
+        body.dark-mode {
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+        }
+        
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(76, 175, 80, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+        
+        body.dark-mode .navbar {
+            background: rgba(76, 175, 80, 0.95);
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .nav-menu a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--light-green);
+            transform: translateY(-2px);
+        }
+        
+        .nav-menu a.active {
+            color: var(--light-green);
+            font-weight: 700;
+        }
+        
+        .nav-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+        
+        .theme-toggle {
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 50%;
+            transition: background 0.3s ease;
+            color: white;
+        }
+        
+        .theme-toggle:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        .contact-btn {
+            background: var(--green-btn);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .contact-btn:hover {
+            background: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.3);
+        }
+        
+        /* Page Header */
+        .page-header {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--blue) 100%);
+            color: white;
+            padding: 150px 0 80px;
+            text-align: center;
+            margin-top: 80px;
+        }
+        
+        .page-header h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .page-header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+        
+        /* Hero Section */
+        .hero-products {
+            background: linear-gradient(135deg, var(--brown), var(--primary-green));
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin: 3rem 0;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .hero-products h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero-products p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .stat-card {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--light-green);
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+        
+        /* Products Grid */
+        .products-section {
+            padding: 4rem 2rem;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-green);
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-green), var(--blue));
+            border-radius: 2px;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-top: 5px solid var(--primary-green);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        body.dark-mode .product-card {
+            background: #2a2a2a;
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .product-card:hover .product-image {
+            transform: scale(1.05);
+        }
+        
+        .product-content {
+            padding: 2rem;
+        }
+        
+        .product-title {
+            font-size: 1.8rem;
+            color: var(--primary-green);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        .product-description {
+            font-size: 1rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            color: #666;
+        }
+        
+        body.dark-mode .product-description {
+            color: #ccc;
+        }
+        
+        .product-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        
+        .product-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .product-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .product-features li i {
+            color: var(--primary-green);
+            margin-left: 0.5rem;
+        }
+        
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--brown);
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+        
+        .product-btn {
+            background: linear-gradient(135deg, var(--primary-green), var(--blue));
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            font-family: 'Vazirmatn', sans-serif;
+            font-size: 1rem;
+        }
+        
+        .product-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(76, 175, 80, 0.3);
+        }
+        
+        /* Process Section */
+        .process-section {
+            background: var(--light-bg);
+            padding: 4rem 2rem;
+            margin: 3rem 0;
+        }
+        
+        body.dark-mode .process-section {
+            background: #2a2a2a;
+        }
+        
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .process-step {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .process-step:hover {
+            transform: translateY(-5px);
+        }
+        
+        body.dark-mode .process-step {
+            background: #2a2a2a;
+        }
+        
+        .process-icon {
+            font-size: 3rem;
+            color: var(--primary-green);
+            margin-bottom: 1rem;
+        }
+        
+        .process-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--brown);
+            margin-bottom: 1rem;
+        }
+        
+        .process-description {
+            font-size: 0.95rem;
+            color: #666;
+        }
+        
+        body.dark-mode .process-description {
+            color: #ccc;
+        }
+        
+        /* Quality Section */
+        .quality-section {
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        
+        .quality-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .quality-item {
+            padding: 2rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-right: 4px solid var(--primary-green);
+        }
+        
+        body.dark-mode .quality-item {
+            background: #2a2a2a;
+        }
+        
+        .quality-icon {
+            font-size: 2.5rem;
+            color: var(--primary-green);
+            margin-bottom: 1rem;
+        }
+        
+        .quality-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--brown);
+            margin-bottom: 1rem;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--brown), var(--primary-green));
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin: 3rem 0;
+        }
+        
+        .cta-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-description {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .cta-btn {
+            background: white;
+            color: var(--primary-green);
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        
+        .cta-btn.secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        
+        .cta-btn.secondary:hover {
+            background: white;
+            color: var(--primary-green);
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--brown);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+        
+        .footer p {
+            margin: 0;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            
+            .page-header h1 {
+                font-size: 2rem;
+            }
+            
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-tree"></i> ابودبس
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html">خانه</a></li>
+                <li><a href="history.html">تاریخچه</a></li>
+                <li><a href="gallery.html">گالری</a></li>
+                <li><a href="products.html" class="active">محصولات</a></li>
+                <li><a href="martyr.html">شهید تقوی‌فر</a></li>
+                <li><a href="contact.html">تماس با ما</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="contact.html" class="contact-btn">
+                    <i class="fas fa-phone"></i>
+                    تماس
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1>محصولات روستای ابودبس</h1>
+        <p>مرغوب‌ترین محصولات خرمای استان خوزستان</p>
+    </header>
+
+    <!-- Hero Products Section -->
+    <section class="hero-products">
+        <div class="container">
+            <h2>طلای کارون</h2>
+            <p>
+                روستای ابودبس با بیش از ۳۰ هزار اصله نخل، یکی از بزرگ‌ترین تولیدکنندگان خرمای مرغوب برحی در استان خوزستان است. محصولات ما با کیفیت بی‌نظیر و طعم منحصربه‌فرد، در بازارهای داخلی و بین‌المللی شناخته شده هستند.
+            </p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">350000</span>
+                    <div class="stat-label">اصله نخل</div>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">620</span>
+                    <div class="stat-label">تن تولید سالانه</div>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">130000</span>
+                    <div class="stat-label">هکتار باغ </div>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">۸۰%</span>
+                    <div class="stat-label">صادرات به کشورها</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="section-title">محصولات اصلی</h2>
+            
+            <div class="products-grid">
+                <!-- Barhi Dates -->
+                <div class="product-card">
+                    <img src="" alt="خرمای برحی" class="product-image">
+                    <div class="product-content">
+                        <h3 class="product-title">خرمای برحی</h3>
+                        <p class="product-description">
+                            مرغوب‌ترین نوع خرمای استان خوزستان با طعم شیرین، بافت نرم و ارزش غذایی بالا. این خرما در بازارهای داخلی و خارجی بسیار مورد توجه است.
+                        </p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check-circle"></i> طعم شیرین و دلپذیر</li>
+                            <li><i class="fas fa-check-circle"></i> بافت نرم و آبدار</li>
+                            <li><i class="fas fa-check-circle"></i> ارزش غذایی بالا</li>
+                            <li><i class="fas fa-check-circle"></i> ماندگاری طولانی</li>
+                            <li><i class="fas fa-check-circle"></i> بدون افزودنی شیمیایی</li>
+                        </ul>
+                        <div class="product-price">تماس برای قیمت</div>
+                        <button class="product-btn" onclick="showContactInfo()">
+                            <i class="fas fa-phone"></i>
+                            سفارش و مشاوره
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Date Syrup -->
+                <div class="product-card">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.iranfardabon.com/2d6d1d5e8fbbb2d0f3a3e1c4e4c7b8b3e5e6f7a8.jpg" alt="شیره خرما" class="product-image">
+                    <div class="product-content">
+                        <h3 class="product-title">شیره خرما</h3>
+                        <p class="product-description">
+                            فرآورده سنتی و پرارزش از خرمای مرغوب برحی که به روش سنتی و صنعتی تولید می‌شود. منبع غنی از انرژی و مواد معدنی.
+                        </p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check-circle"></i> ۱۰۰٪ طبیعی</li>
+                            <li><i class="fas fa-check-circle"></i> سرشار از آهن و پتاسیم</li>
+                            <li><i class="fas fa-check-circle"></i> منبع انرژی فوری</li>
+                            <li><i class="fas fa-check-circle"></i> تقویت کننده عمومی بدن</li>
+                            <li><i class="fas fa-check-circle"></i> مناسب برای صبحانه</li>
+                        </ul>
+                        <div class="product-price">تماس برای قیمت</div>
+                        <button class="product-btn" onclick="showContactInfo()">
+                            <i class="fas fa-phone"></i>
+                            سفارش و مشاوره
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Klute Dates -->
+                <div class="product-card">
+                    <img src="https://kimi-web-img.moonshot.cn/img/contents.7gogo.jp/3f4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d.jpg" alt="خرمای کلوته" class="product-image">
+                    <div class="product-content">
+                        <h3 class="product-title">خرمای کلوته</h3>
+                        <p class="product-description">
+                            نوع دیگری از خرمای مرغوب منطقه با ویژگی‌های خاص و طعم منحصربه‌فرد. این خرما دارای ظاهر زیبا و کیفیت بالا است.
+                        </p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check-circle"></i> ظاهر زیبا و جذاب</li>
+                            <li><i class="fas fa-check-circle"></i> طعم منحصربه‌فرد</li>
+                            <li><i class="fas fa-check-circle"></i> کیفیت ثابت و مطمئن</li>
+                            <li><i class="fas fa-check-circle"></i> مناسب برای هدیه</li>
+                            <li><i class="fas fa-check-circle"></i> بسته‌بندی شیک</li>
+                        </ul>
+                        <div class="product-price">تماس برای قیمت</div>
+                        <button class="product-btn" onclick="showContactInfo()">
+                            <i class="fas fa-phone"></i>
+                            سفارش و مشاوره
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <h2 class="section-title">فرآیند تولید</h2>
+            
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="process-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3 class="process-title">کاشت و نگهداری</h3>
+                    <p class="process-description">
+                        نخل‌ها با دقت و مهارت بالا کاشته شده و با استفاده از روش‌های مدرن و سنتی نگهداری می‌شوند.
+                    </p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="process-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="process-title">آبیاری و تغذیه</h3>
+                    <p class="process-description">
+                        آبیاری منظم با آب رودخانه کارون و استفاده از کودهای طبیعی برای رشد بهینه نخل‌ها.
+                    </p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="process-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="process-title">برداشت دستی</h3>
+                    <p class="process-description">
+                        خرماها به صورت دستی و با دقت برداشت شده تا از آسیب دیدن آنها جلوگیری شود.
+                    </p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="process-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3 class="process-title">بسته‌بندی</h3>
+                    <p class="process-description">
+                        بسته‌بندی بهداشتی و استاندارد با استفاده از مواد با کیفیت برای حفظ تازگی محصول.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Section -->
+    <section class="quality-section">
+        <div class="container">
+            <h2 class="section-title">ویژگی‌های کیفیت محصولات</h2>
+            
+            <div class="quality-features">
+                <div class="quality-item">
+                    <div class="quality-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="quality-title">گواهی کیفیت</h3>
+                    <p>تمامی محصولات دارای گواهی کیفیت از سازمان جهاد کشاورزی و استاندارد ملی ایران هستند.</p>
+                </div>
+                
+                <div class="quality-item">
+                    <div class="quality-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3 class="quality-title">بدون افزودنی</h3>
+                    <p>محصولات ما کاملاً طبیعی و بدون هیچ‌گونه افزودنی شیمیایی یا نگهدارنده مصنوعی تولید می‌شوند.</p>
+                </div>
+                
+                <div class="quality-item">
+                    <div class="quality-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="quality-title">بسته‌بندی ایمن</h3>
+                    <p>بسته‌بندی محصولات به گونه‌ای است که در برابر ضربه، رطوبت و تغییرات دما محافظت کامل داشته باشد.</p>
+                </div>
+                
+                <div class="quality-item">
+                    <div class="quality-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="quality-title">تحویل سریع</h3>
+                    <p>ارسال محصولات به تمام نقاط کشور با استفاده از بهترین سیستم‌های حمل و نقل و در کوتاه‌ترین زمان.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">سفارش محصولات</h2>
+            <p class="cta-description">
+                برای سفارش محصولات مرغوب روستای ابودبس و اطلاع از قیمت‌های روز، با ما تماس بگیرید یا از طریق فرم تماس اقدام کنید.
+            </p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="cta-btn">
+                    <i class="fas fa-phone"></i>
+                    تماس با ما
+                </a>
+                <a href="gallery.html" class="cta-btn secondary">
+                    <i class="fas fa-images"></i>
+                    گالری تصاویر
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; ۱۴۰۴ ابودبس.IR - تمامی حقوق محفوظ است.</p>
+    </footer>
+
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle('dark-mode');
+            const themeIcon = document.querySelector('.theme-toggle i');
+            if (document.body.classList.contains('dark-mode')) {
+                themeIcon.className = 'fas fa-sun';
+            } else {
+                themeIcon.className = 'fas fa-moon';
+            }
+        }
+
+        function showContactInfo() {
+            alert('برای سفارش و مشاوره، لطفاً با شماره تلفن‌های موجود در صفحه تماس با ما تماس بگیرید.');
+        }
+    </script>
+</body>
+</html>
